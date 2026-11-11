@@ -1,0 +1,19 @@
+# Environment for dhps_mapping (Flegg et al., 2022).
+# The code uses PyMC 2 (pm.MCMC, pymc.gp, hdf5 trace db), which conda-forge
+# ships only up to Python 3.9. np.alen requires numpy < 1.23; `imp` requires Python < 3.12.
+# Build instructions: see README.md.
+# setuptools<60 is needed for numpy.distutils/f2py to build st_cov_fun.
+name: dhps_mapping
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9
+  - pymc=2.3.8
+  - numpy=1.22.4
+  - scipy=1.13.1
+  - matplotlib=3.8.4
+  - pytables=3.9.2
+  - gdal=3.11.3
+  - pyshp
+  - setuptools<60
