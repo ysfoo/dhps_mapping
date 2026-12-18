@@ -1,0 +1,22 @@
+# Python cache
+__pycache__
+
+# Rasters
+**.flt
+**.hdr
+**.png
+
+# Binary files
+**.npz
+**.npy
+
+# Log files
+**.log
+# Inputs and outputs not kept in git (see README: "Vecchia joint draws and aggregated medians")
+2019_Global_PfPR/
+vecchia_540/
+median_540/
+imgs/
+
+# Exploration, validation and superseded files: kept locally only
+archive/
